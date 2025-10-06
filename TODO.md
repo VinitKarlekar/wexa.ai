@@ -1,0 +1,7 @@
+- [x] Create Next.js application
+- [ ] Create Dockerfile
+- [ ] Create GitHub Actions workflow (.github/workflows/ci.yml)
+- [ ] Create Kubernetes manifests (k8s/deployment.yaml and k8s/service.yaml)
+- [ ] Create README.md
+- [ ] Initialize Git repository and commit changes
+- [ ] Provide instructions for GitHub repository creation and push
